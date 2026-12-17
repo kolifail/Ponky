@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="64dp"
+    android:layout_height="64dp"
+    android:padding="4dp">
+
+    <ImageButton
+        android:id="@+id/btn_floating_bubble"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_floating_button"
+        android:contentDescription="Tap to translate screen to Roman Urdu"
+        android:elevation="10dp"
+        android:padding="13dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_translate" />
+
+    <ProgressBar
+        android:id="@+id/progress_bubble"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:indeterminateTint="#FFFFFF"
+        android:visibility="gone" />
+
+</FrameLayout>

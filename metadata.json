@@ -1,0 +1,6 @@
+{
+  "name": "RomonTarjuma — Original Roman Urdu Translator",
+  "description": "Instant Roman Urdu translator for Chrome, web novels, manga, and manhwa with native Android floating overlay APK builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

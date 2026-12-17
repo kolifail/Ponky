@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RomonTarjuma</string>
+    <string name="notif_channel_name">Floating Roman Urdu Translator</string>
+    <string name="notif_title">RomonTarjuma Active Hai</string>
+    <string name="notif_text">Chrome ya Manga par floating button daba kar instant Roman Urdu payein.</string>
+</resources>
